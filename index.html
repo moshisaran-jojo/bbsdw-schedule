@@ -955,7 +955,7 @@
       padding-top: var(--space-2);
     }
   </style>
-<style data-link-removed-style>a[data-link-removed],a[href*="zPythonSafez"]:not([onclick]){pointer-events:none!important;cursor:default!important;opacity:.6}</style></head>
+</head>
 <body>
 
   <header class="page-header">
@@ -968,7 +968,7 @@
       </p>
       <div class="header-meta">
         <div class="meta-item"><strong>ข้อมูล ณ วันที่:</strong> 13 ธ.ค. 2569</div>
-        <div class="meta-item"><strong>กำหนดเสร็จ i2:</strong> ก่อน 24 ธ.ค. 2569</div>
+        <div class="meta-item"><strong>กำหนดเสร็จ i2:</strong> ภายใน 25 ธ.ค. 2569</div>
         <div class="meta-item"><strong>กำหนดเสร็จ i1:</strong> ก่อน 25 ก.พ. 2570</div>
         <div class="meta-item"><strong>อ้างอิง:</strong> ประกาศ สนค. ที่ 098/2569 และ อว 8127/ว 1140</div>
       </div>
@@ -979,7 +979,7 @@
     <!-- Quick Navigation -->
     <nav class="section-nav" aria-label="ทางลัดไปยังหัวข้อ">
       <a class="nav-pill" href="#calendar-section">ปฏิทินรายเดือน</a>
-      <a class="nav-pill" href="#phase-i2"><span class="dot dot-i2"></span>ระยะที่ 1: ส่วนงาน i2 (18–23 ธ.ค. 69)</a>
+      <a class="nav-pill" href="#phase-i2"><span class="dot dot-i2"></span>ระยะที่ 1: ส่วนงาน i2 (21–25 ธ.ค. 69)</a>
       <a class="nav-pill" href="#phase-i1"><span class="dot dot-i1"></span>ระยะที่ 2: ส่วนงาน i1 (5 ม.ค.–4 ก.พ. 70)</a>
       <a class="nav-pill" href="#excluded-section"><span class="dot dot-excluded"></span>รายการคัดออก (กำลังแก้ไข)</a>
       <a class="nav-pill" href="#holidays-section"><span class="dot dot-holiday"></span>วันหยุดราชการที่หลีกเลี่ยง</a>
@@ -1041,12 +1041,12 @@
             ระยะที่ 1: งานนวัตกรรมสำนักงานคณบดี
             <span class="badge badge-i2">i2 • 10 ระบบ</span>
           </h2>
-          <p class="section-desc">กรอบเวลา: 18 – 23 ธันวาคม 2569 (4 วันทำการ — สิ้นสุดก่อน 24 ธ.ค. 2569)</p>
+          <p class="section-desc">กรอบเวลา: 21 – 25 ธันวาคม 2569 (4 วันทำการ — 21, 22, 23 และ 25 ธ.ค. 2569)</p>
         </div>
       </div>
 
       <div class="callout callout-i2">
-        <strong>หมายเหตุการจัดตาราง i2:</strong> เริ่มตารางตั้งแต่วันศุกร์ที่ <strong>18 ธ.ค. 2569</strong> เป็นต้นไป รวมมีวันทำการ <strong>4 วัน</strong> (18, 21, 22, 23 ธ.ค. 2569) โดยจัดกลุ่มระบบที่เกี่ยวข้องกันวันละ <strong>2–3 ระบบ</strong> (เช้า–บ่าย) เพื่อให้ส่งมอบครบทั้ง 10 ระบบทันกำหนดก่อน 24 ธ.ค. 2569
+        <strong>หมายเหตุการจัดตาราง i2:</strong> เริ่มตารางตั้งแต่วันจันทร์ที่ <strong>21 ธ.ค. 2569</strong> เป็นต้นไป รวมมีวันทำการ <strong>4 วัน</strong> (21, 22, 23 และ 25 ธ.ค. 2569) โดยจัดกลุ่มระบบที่เกี่ยวข้องกันวันละ <strong>2–3 ระบบ</strong> (เช้า–บ่าย) เพื่อให้ส่งมอบครบทั้ง 10 ระบบ
       </div>
 
       <div class="table-wrap">
@@ -1218,46 +1218,10 @@
       "use strict";
 
       const SYSTEMS = [
-        // Phase 1: i2 (18 - 23 Dec 2569)
+        // Phase 1: i2 (21 - 25 Dec 2569)
         {
           id: "i2-1",
           order: 1,
-          unit: "i2",
-          unitName: "งานนวัตกรรมสำนักงานคณบดี (i2)",
-          date: "2026-12-18",
-          dateThai: "ศุกร์ 18 ธ.ค. 2569",
-          slot: "รอบเช้า (ช่วงที่ 1)",
-          name: "BBS CWIE",
-          url: "https://bbsdw.buu.ac.th/bbsapp/cwie",
-          note: "เริ่มส่งมอบวันแรก จัดกลุ่มระบบใต้ /bbsapp/ ร่วมกับ BBS CWIE Care Portal และระบบห้องเรียนออนไลน์"
-        },
-        {
-          id: "i2-2",
-          order: 2,
-          unit: "i2",
-          unitName: "งานนวัตกรรมสำนักงานคณบดี (i2)",
-          date: "2026-12-18",
-          dateThai: "ศุกร์ 18 ธ.ค. 2569",
-          slot: "รอบเช้า (ช่วงที่ 2)",
-          name: "BBS CWIE Care Portal",
-          url: "https://bbsdw.buu.ac.th/bbsapp/cwiecare/",
-          note: "จัดต่อเนื่องจาก BBS CWIE ในรอบเช้า (กลุ่มระบบ CWIE ใต้ path /bbsapp/ เดียวกัน)"
-        },
-        {
-          id: "i2-3",
-          order: 3,
-          unit: "i2",
-          unitName: "งานนวัตกรรมสำนักงานคณบดี (i2)",
-          date: "2026-12-18",
-          dateThai: "ศุกร์ 18 ธ.ค. 2569",
-          slot: "รอบบ่าย",
-          name: "ระบบห้องเรียนออนไลน์",
-          url: "https://bbsdw.buu.ac.th/bbsapp/classbbs/",
-          note: "เดโมและส่งมอบรอบบ่าย (ระบบในกลุ่ม /bbsapp/ รวม 3 ระบบในวันที่ 18 ธ.ค. 2569)"
-        },
-        {
-          id: "i2-4",
-          order: 4,
           unit: "i2",
           unitName: "งานนวัตกรรมสำนักงานคณบดี (i2)",
           date: "2026-12-21",
@@ -1268,8 +1232,8 @@
           note: "จัดรอบเช้าคู่กับระบบ QR (ระบบขนาดเล็ก) ก่อนต่อด้วยงานบุคคลในรอบบ่าย"
         },
         {
-          id: "i2-5",
-          order: 5,
+          id: "i2-2",
+          order: 2,
           unit: "i2",
           unitName: "งานนวัตกรรมสำนักงานคณบดี (i2)",
           date: "2026-12-21",
@@ -1280,8 +1244,8 @@
           note: "ระบบขนาดเล็ก จัดต่อเนื่องในช่วงเช้าของวันจันทร์ที่ 21 ธ.ค. 2569"
         },
         {
-          id: "i2-6",
-          order: 6,
+          id: "i2-3",
+          order: 3,
           unit: "i2",
           unitName: "งานนวัตกรรมสำนักงานคณบดี (i2)",
           date: "2026-12-21",
@@ -1292,8 +1256,8 @@
           note: "จัดรอบบ่ายเต็มช่วง (ควรตรวจสอบสิทธิ์เข้าถึงข้อมูลส่วนบุคคลและ MFA อย่างละเอียด)"
         },
         {
-          id: "i2-7",
-          order: 7,
+          id: "i2-4",
+          order: 4,
           unit: "i2",
           unitName: "งานนวัตกรรมสำนักงานคณบดี (i2)",
           date: "2026-12-22",
@@ -1304,20 +1268,20 @@
           note: "จับคู่กลุ่มงานวิจัยและงานวิชาการในวันเดียวกัน (รอบเช้า–รอบบ่าย)"
         },
         {
-          id: "i2-8",
-          order: 8,
+          id: "i2-5",
+          order: 5,
           unit: "i2",
           unitName: "งานนวัตกรรมสำนักงานคณบดี (i2)",
           date: "2026-12-22",
           dateThai: "อังคาร 22 ธ.ค. 2569",
           slot: "รอบบ่าย",
           name: "งานวิชาการ",
-          url: "https://bbsdw.buu.ac.th/aca/",
+          url: "https://bbsdw.buu.ac.th/bbsapp/aca",
           note: "เดโมและส่งมอบรอบบ่าย ต่อจากงานวิจัย"
         },
         {
-          id: "i2-9",
-          order: 9,
+          id: "i2-6",
+          order: 6,
           unit: "i2",
           unitName: "งานนวัตกรรมสำนักงานคณบดี (i2)",
           date: "2026-12-23",
@@ -1325,11 +1289,11 @@
           slot: "รอบเช้า",
           name: "งานอาคาร (น้องพัฒนา)",
           url: "https://bbsdw.buu.ac.th/bud-de-part/programs",
-          note: "เดโมและส่งมอบรอบเช้าในวันทำการสุดท้ายก่อนครบกำหนด 24 ธ.ค. 2569"
+          note: "เดโมและส่งมอบรอบเช้า คู่กับรายการ Server ตัวใหม่ในรอบบ่าย"
         },
         {
-          id: "i2-10",
-          order: 10,
+          id: "i2-7",
+          order: 7,
           unit: "i2",
           unitName: "งานนวัตกรรมสำนักงานคณบดี (i2)",
           date: "2026-12-23",
@@ -1337,7 +1301,43 @@
           slot: "รอบบ่าย",
           name: "Server ตัวใหม่",
           url: null,
-          note: "สถานะตามเอกสาร: รอ link — จัดไว้วันทำการสุดท้ายก่อนกำหนด 24 ธ.ค. 2569 เพื่อเผื่อเวลาเตรียมลิงก์และโครงสร้างส่งมอบ"
+          note: "สถานะตามเอกสาร: รอ link — เผื่อเวลาเตรียมลิงก์และโครงสร้างส่งมอบ"
+        },
+        {
+          id: "i2-8",
+          order: 8,
+          unit: "i2",
+          unitName: "งานนวัตกรรมสำนักงานคณบดี (i2)",
+          date: "2026-12-25",
+          dateThai: "ศุกร์ 25 ธ.ค. 2569",
+          slot: "รอบเช้า (ช่วงที่ 1)",
+          name: "BBS CWIE",
+          url: "https://bbsdw.buu.ac.th/bbsapp/cwie",
+          note: "จัดกลุ่มระบบใต้ /bbsapp/ ร่วมกับ BBS CWIE Care Portal และระบบห้องเรียนออนไลน์"
+        },
+        {
+          id: "i2-9",
+          order: 9,
+          unit: "i2",
+          unitName: "งานนวัตกรรมสำนักงานคณบดี (i2)",
+          date: "2026-12-25",
+          dateThai: "ศุกร์ 25 ธ.ค. 2569",
+          slot: "รอบเช้า (ช่วงที่ 2)",
+          name: "BBS CWIE Care Portal",
+          url: "https://bbsdw.buu.ac.th/bbsapp/cwiecare/",
+          note: "จัดต่อเนื่องจาก BBS CWIE ในรอบเช้า (กลุ่มระบบ CWIE ใต้ path /bbsapp/ เดียวกัน)"
+        },
+        {
+          id: "i2-10",
+          order: 10,
+          unit: "i2",
+          unitName: "งานนวัตกรรมสำนักงานคณบดี (i2)",
+          date: "2026-12-25",
+          dateThai: "ศุกร์ 25 ธ.ค. 2569",
+          slot: "รอบบ่าย",
+          name: "ระบบห้องเรียนออนไลน์",
+          url: "https://bbsdw.buu.ac.th/bbsapp/classbbs/",
+          note: "เดโมและส่งมอบรอบบ่าย (ระบบในกลุ่ม /bbsapp/ รวม 3 ระบบในวันที่ 25 ธ.ค. 2569)"
         },
 
         // Phase 2: i1 (5 Jan - 4 Feb 2570)
@@ -1498,7 +1498,6 @@
       };
 
       const DEADLINES = {
-        "2026-12-24": { label: "ครบกำหนด i2", cls: "tag-deadline" },
         "2027-02-25": { label: "ครบกำหนด i1", cls: "tag-deadline-i1" }
       };
 
@@ -1537,7 +1536,7 @@
       function renderCalendar() {
         const meta = MONTHS[currentMonth];
         const firstDay = new Date(meta.year, meta.month, 1);
-        const startWeekday = firstDay.getDay(); // 0=Sun..6=Sat
+        const startWeekday = firstDay.getDay();
         const daysInMonth = new Date(meta.year, meta.month + 1, 0).getDate();
         const totalCells = Math.ceil((startWeekday + daysInMonth) / 7) * 7;
 
